@@ -1,0 +1,1 @@
+Invalid project directory provided, no such directory: C:\Users\mugunga pacific\Desktop\ERNAM Digital Twin\web\lint

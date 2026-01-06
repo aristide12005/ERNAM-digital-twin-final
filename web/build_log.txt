@@ -1,0 +1,24 @@
+
+> web@0.1.0 build
+> next build
+
+▲ Next.js 16.1.1 (Turbopack)
+- Environments: .env.local
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 33.8s
+  Running TypeScript ...
+Failed to compile.
+
+./components/dashboard/messaging/ChatWindow.tsx:21:4
+Type error: Cannot find name 'ChatWindowProps'.
+
+[0m [90m 19 |[39m     onCall[33m,[39m
+ [90m 20 |[39m     disableCalls [33m=[39m [36mfalse[39m
+[31m[1m>[22m[39m[90m 21 |[39m }[33m:[39m [33mChatWindowProps[39m) {
+ [90m    |[39m    [31m[1m^[22m[39m
+ [90m 22 |[39m     [36mconst[39m t [33m=[39m useTranslations([32m'Messaging'[39m)[33m;[39m
+ [90m 23 |[39m     [36mconst[39m messagesEndRef [33m=[39m useRef[33m<[39m[33mHTMLDivElement[39m[33m>[39m([36mnull[39m)[33m;[39m
+ [90m 24 |[39m     [36mconst[39m [isTyping[33m,[39m setIsTyping] [33m=[39m useState([36mfalse[39m)[33m;[39m [90m// Mock for now, can be real-time later[39m[0m
+Next.js build worker exited with code: 1 and signal: null
